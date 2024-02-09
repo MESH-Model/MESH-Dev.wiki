@@ -312,4 +312,4 @@ This process will not automatically clean (i.e., delete) the intermediary module
 make clean
 ```
 
-:top: [Back to the top](#welcome-to-the-mesh-dev-wiki)
+:top: [Back to the top](#compiling-the-code)
