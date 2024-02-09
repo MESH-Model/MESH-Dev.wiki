@@ -1,5 +1,9 @@
 # Compiling the code
 
+Page contents:
+* [Compiling the code](#compiling-the-code)
+  * [Windows using MSYS/Mings-w64](#compiling-for-windows-using-mingw-w64-in-msys-with-gnugcc-and-gnugfortran)
+
 ## Compiling for Windows using Mingw-w64 in MSYS with GNU/gcc and GNU/gfortran
 
 This page describes how to use the [Mingw-w64](http://mingw-w64.org/doku.php) distribution within the [MSYS](https://www.msys2.org/) environment to compile Standalone MESH with the GNU/gcc and GNU/gfortran compilers.
